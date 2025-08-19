@@ -1,0 +1,16 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_to_second"
+        android:title="עבור למסך השני"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_to_main"
+        android:title="חזור למסך הראשי"
+        app:showAsAction="never" />
+
+</menu>
+
+
